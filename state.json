@@ -24,12 +24,13 @@
     "hiking:kungsleden/etapp-07-kaitumjaurestugorna-teusajaurestugorna",
     "place:north-america/united-states-of-america/california/big-sur",
     "place:africa/uganda/lake-mburo",
-    "hiking:tiveden/trail-04-trehrningsrundan"
+    "hiking:tiveden/trail-04-trehrningsrundan",
+    "place:europe/italy/rome"
   ],
   "last": {
-    "key": "hiking:tiveden/trail-04-trehrningsrundan",
-    "groupKey": "hiking/tiveden",
-    "mediaId": "18067832768651548",
-    "postedAt": "2026-11-29T11:32:05.750Z"
+    "key": "place:europe/italy/rome",
+    "groupKey": "europe/italy",
+    "mediaId": "18175803166407808",
+    "postedAt": "2026-11-30T11:32:34.548Z"
   }
 }
