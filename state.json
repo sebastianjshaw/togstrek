@@ -25,12 +25,13 @@
     "place:north-america/united-states-of-america/california/big-sur",
     "place:africa/uganda/lake-mburo",
     "hiking:tiveden/trail-04-trehrningsrundan",
-    "place:europe/italy/rome"
+    "place:europe/italy/rome",
+    "hiking:hoga-kusten/route8"
   ],
   "last": {
-    "key": "place:europe/italy/rome",
-    "groupKey": "europe/italy",
-    "mediaId": "18175803166407808",
-    "postedAt": "2026-11-30T11:32:34.548Z"
+    "key": "hiking:hoga-kusten/route8",
+    "groupKey": "hiking/hoga-kusten",
+    "mediaId": "17877541737649533",
+    "postedAt": "2026-12-01T11:32:28.293Z"
   }
 }
