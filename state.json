@@ -28,12 +28,13 @@
     "place:europe/italy/rome",
     "hiking:hoga-kusten/route8",
     "place:asia/thailand/phang-nga",
-    "place:europe/sweden/orebro/karlskoga"
+    "place:europe/sweden/orebro/karlskoga",
+    "place:africa/egypt/luxor"
   ],
   "last": {
-    "key": "place:europe/sweden/orebro/karlskoga",
-    "groupKey": "europe/sweden",
-    "mediaId": "18111506372194069",
-    "postedAt": "2026-12-03T11:32:20.328Z"
+    "key": "place:africa/egypt/luxor",
+    "groupKey": "africa/egypt",
+    "mediaId": "18138093667767854",
+    "postedAt": "2026-12-04T11:32:33.287Z"
   }
 }
