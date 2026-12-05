@@ -29,12 +29,13 @@
     "hiking:hoga-kusten/route8",
     "place:asia/thailand/phang-nga",
     "place:europe/sweden/orebro/karlskoga",
-    "place:africa/egypt/luxor"
+    "place:africa/egypt/luxor",
+    "place:europe/sweden/blekinge/aspo"
   ],
   "last": {
-    "key": "place:africa/egypt/luxor",
-    "groupKey": "africa/egypt",
-    "mediaId": "18138093667767854",
-    "postedAt": "2026-12-04T11:32:33.287Z"
+    "key": "place:europe/sweden/blekinge/aspo",
+    "groupKey": "europe/sweden",
+    "mediaId": "18020602772748764",
+    "postedAt": "2026-12-05T11:32:09.071Z"
   }
 }
