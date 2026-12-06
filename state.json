@@ -30,12 +30,13 @@
     "place:asia/thailand/phang-nga",
     "place:europe/sweden/orebro/karlskoga",
     "place:africa/egypt/luxor",
-    "place:europe/sweden/blekinge/aspo"
+    "place:europe/sweden/blekinge/aspo",
+    "place:europe/united-kingdom/northern-ireland/ballymena"
   ],
   "last": {
-    "key": "place:europe/sweden/blekinge/aspo",
-    "groupKey": "europe/sweden",
-    "mediaId": "18020602772748764",
-    "postedAt": "2026-12-05T11:32:09.071Z"
+    "key": "place:europe/united-kingdom/northern-ireland/ballymena",
+    "groupKey": "europe/united-kingdom",
+    "mediaId": "18128075482909194",
+    "postedAt": "2026-12-06T11:32:09.445Z"
   }
 }
