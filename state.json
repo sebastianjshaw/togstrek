@@ -31,12 +31,13 @@
     "place:europe/sweden/orebro/karlskoga",
     "place:africa/egypt/luxor",
     "place:europe/sweden/blekinge/aspo",
-    "place:europe/united-kingdom/northern-ireland/ballymena"
+    "place:europe/united-kingdom/northern-ireland/ballymena",
+    "place:asia/tajikistan/voru"
   ],
   "last": {
-    "key": "place:europe/united-kingdom/northern-ireland/ballymena",
-    "groupKey": "europe/united-kingdom",
-    "mediaId": "18128075482909194",
-    "postedAt": "2026-12-06T11:32:09.445Z"
+    "key": "place:asia/tajikistan/voru",
+    "groupKey": "asia/tajikistan",
+    "mediaId": "18020983160972756",
+    "postedAt": "2026-12-07T11:32:27.666Z"
   }
 }
