@@ -32,12 +32,13 @@
     "place:africa/egypt/luxor",
     "place:europe/sweden/blekinge/aspo",
     "place:europe/united-kingdom/northern-ireland/ballymena",
-    "place:asia/tajikistan/voru"
+    "place:asia/tajikistan/voru",
+    "place:asia/kyrgyzstan/kochkor"
   ],
   "last": {
-    "key": "place:asia/tajikistan/voru",
-    "groupKey": "asia/tajikistan",
-    "mediaId": "18020983160972756",
-    "postedAt": "2026-12-07T11:32:27.666Z"
+    "key": "place:asia/kyrgyzstan/kochkor",
+    "groupKey": "asia/kyrgyzstan",
+    "mediaId": "17943148086407579",
+    "postedAt": "2026-12-08T11:32:17.174Z"
   }
 }
