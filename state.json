@@ -33,12 +33,13 @@
     "place:europe/sweden/blekinge/aspo",
     "place:europe/united-kingdom/northern-ireland/ballymena",
     "place:asia/tajikistan/voru",
-    "place:asia/kyrgyzstan/kochkor"
+    "place:asia/kyrgyzstan/kochkor",
+    "place:europe/lithuania/trakai"
   ],
   "last": {
-    "key": "place:asia/kyrgyzstan/kochkor",
-    "groupKey": "asia/kyrgyzstan",
-    "mediaId": "17943148086407579",
-    "postedAt": "2026-12-08T11:32:17.174Z"
+    "key": "place:europe/lithuania/trakai",
+    "groupKey": "europe/lithuania",
+    "mediaId": "18125982973939113",
+    "postedAt": "2026-12-09T11:32:09.138Z"
   }
 }
