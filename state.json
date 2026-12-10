@@ -34,12 +34,13 @@
     "place:europe/united-kingdom/northern-ireland/ballymena",
     "place:asia/tajikistan/voru",
     "place:asia/kyrgyzstan/kochkor",
-    "place:europe/lithuania/trakai"
+    "place:europe/lithuania/trakai",
+    "place:europe/bosnia-and-herzegovina/sarajevo"
   ],
   "last": {
-    "key": "place:europe/lithuania/trakai",
-    "groupKey": "europe/lithuania",
-    "mediaId": "18125982973939113",
-    "postedAt": "2026-12-09T11:32:09.138Z"
+    "key": "place:europe/bosnia-and-herzegovina/sarajevo",
+    "groupKey": "europe/bosnia-and-herzegovina",
+    "mediaId": "18463354081192611",
+    "postedAt": "2026-12-10T11:32:56.617Z"
   }
 }
