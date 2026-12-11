@@ -35,12 +35,13 @@
     "place:asia/tajikistan/voru",
     "place:asia/kyrgyzstan/kochkor",
     "place:europe/lithuania/trakai",
-    "place:europe/bosnia-and-herzegovina/sarajevo"
+    "place:europe/bosnia-and-herzegovina/sarajevo",
+    "place:europe/turkiye/pamukkale"
   ],
   "last": {
-    "key": "place:europe/bosnia-and-herzegovina/sarajevo",
-    "groupKey": "europe/bosnia-and-herzegovina",
-    "mediaId": "18463354081192611",
-    "postedAt": "2026-12-10T11:32:56.617Z"
+    "key": "place:europe/turkiye/pamukkale",
+    "groupKey": "europe/turkiye",
+    "mediaId": "18197956882396497",
+    "postedAt": "2026-12-11T11:32:08.081Z"
   }
 }
