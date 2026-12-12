@@ -36,12 +36,13 @@
     "place:asia/kyrgyzstan/kochkor",
     "place:europe/lithuania/trakai",
     "place:europe/bosnia-and-herzegovina/sarajevo",
-    "place:europe/turkiye/pamukkale"
+    "place:europe/turkiye/pamukkale",
+    "hiking:nepal/annapurna/annapurna-trail-day-4"
   ],
   "last": {
-    "key": "place:europe/turkiye/pamukkale",
-    "groupKey": "europe/turkiye",
-    "mediaId": "18197956882396497",
-    "postedAt": "2026-12-11T11:32:08.081Z"
+    "key": "hiking:nepal/annapurna/annapurna-trail-day-4",
+    "groupKey": "hiking/nepal",
+    "mediaId": "17950658907361666",
+    "postedAt": "2026-12-12T11:32:11.296Z"
   }
 }
