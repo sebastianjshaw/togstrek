@@ -37,12 +37,13 @@
     "place:europe/lithuania/trakai",
     "place:europe/bosnia-and-herzegovina/sarajevo",
     "place:europe/turkiye/pamukkale",
-    "hiking:nepal/annapurna/annapurna-trail-day-4"
+    "hiking:nepal/annapurna/annapurna-trail-day-4",
+    "place:asia/kyrgyzstan/bishkek"
   ],
   "last": {
-    "key": "hiking:nepal/annapurna/annapurna-trail-day-4",
-    "groupKey": "hiking/nepal",
-    "mediaId": "17950658907361666",
-    "postedAt": "2026-12-12T11:32:11.296Z"
+    "key": "place:asia/kyrgyzstan/bishkek",
+    "groupKey": "asia/kyrgyzstan",
+    "mediaId": "18121494428517458",
+    "postedAt": "2026-12-13T11:32:31.997Z"
   }
 }
