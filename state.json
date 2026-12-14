@@ -38,12 +38,13 @@
     "place:europe/bosnia-and-herzegovina/sarajevo",
     "place:europe/turkiye/pamukkale",
     "hiking:nepal/annapurna/annapurna-trail-day-4",
-    "place:asia/kyrgyzstan/bishkek"
+    "place:asia/kyrgyzstan/bishkek",
+    "place:asia/uzbekistan/bukhara"
   ],
   "last": {
-    "key": "place:asia/kyrgyzstan/bishkek",
-    "groupKey": "asia/kyrgyzstan",
-    "mediaId": "18121494428517458",
-    "postedAt": "2026-12-13T11:32:31.997Z"
+    "key": "place:asia/uzbekistan/bukhara",
+    "groupKey": "asia/uzbekistan",
+    "mediaId": "17910138153350972",
+    "postedAt": "2026-12-14T11:32:34.462Z"
   }
 }
