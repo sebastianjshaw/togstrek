@@ -39,12 +39,13 @@
     "place:europe/turkiye/pamukkale",
     "hiking:nepal/annapurna/annapurna-trail-day-4",
     "place:asia/kyrgyzstan/bishkek",
-    "place:asia/uzbekistan/bukhara"
+    "place:asia/uzbekistan/bukhara",
+    "place:europe/sweden/skane/lund"
   ],
   "last": {
-    "key": "place:asia/uzbekistan/bukhara",
-    "groupKey": "asia/uzbekistan",
-    "mediaId": "17910138153350972",
-    "postedAt": "2026-12-14T11:32:34.462Z"
+    "key": "place:europe/sweden/skane/lund",
+    "groupKey": "europe/sweden",
+    "mediaId": "18673241296045806",
+    "postedAt": "2026-12-15T11:32:10.874Z"
   }
 }
