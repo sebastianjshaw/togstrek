@@ -40,12 +40,13 @@
     "hiking:nepal/annapurna/annapurna-trail-day-4",
     "place:asia/kyrgyzstan/bishkek",
     "place:asia/uzbekistan/bukhara",
-    "place:europe/sweden/skane/lund"
+    "place:europe/sweden/skane/lund",
+    "place:europe/switzerland/meyrin"
   ],
   "last": {
-    "key": "place:europe/sweden/skane/lund",
-    "groupKey": "europe/sweden",
-    "mediaId": "18673241296045806",
-    "postedAt": "2026-12-15T11:32:10.874Z"
+    "key": "place:europe/switzerland/meyrin",
+    "groupKey": "europe/switzerland",
+    "mediaId": "17923287534534817",
+    "postedAt": "2026-12-16T11:32:31.015Z"
   }
 }
