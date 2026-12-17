@@ -41,12 +41,13 @@
     "place:asia/kyrgyzstan/bishkek",
     "place:asia/uzbekistan/bukhara",
     "place:europe/sweden/skane/lund",
-    "place:europe/switzerland/meyrin"
+    "place:europe/switzerland/meyrin",
+    "place:europe/sweden/ostergotland/norrkoping"
   ],
   "last": {
-    "key": "place:europe/switzerland/meyrin",
-    "groupKey": "europe/switzerland",
-    "mediaId": "17923287534534817",
-    "postedAt": "2026-12-16T11:32:31.015Z"
+    "key": "place:europe/sweden/ostergotland/norrkoping",
+    "groupKey": "europe/sweden",
+    "mediaId": "18136151374764137",
+    "postedAt": "2026-12-17T11:32:31.871Z"
   }
 }
