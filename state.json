@@ -42,12 +42,13 @@
     "place:asia/uzbekistan/bukhara",
     "place:europe/sweden/skane/lund",
     "place:europe/switzerland/meyrin",
-    "place:europe/sweden/ostergotland/norrkoping"
+    "place:europe/sweden/ostergotland/norrkoping",
+    "place:north-america/mexico/uxmal"
   ],
   "last": {
-    "key": "place:europe/sweden/ostergotland/norrkoping",
-    "groupKey": "europe/sweden",
-    "mediaId": "18136151374764137",
-    "postedAt": "2026-12-17T11:32:31.871Z"
+    "key": "place:north-america/mexico/uxmal",
+    "groupKey": "north-america/mexico",
+    "mediaId": "17903589198682910",
+    "postedAt": "2026-12-18T11:32:33.555Z"
   }
 }
