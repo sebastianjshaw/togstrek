@@ -43,12 +43,13 @@
     "place:europe/sweden/skane/lund",
     "place:europe/switzerland/meyrin",
     "place:europe/sweden/ostergotland/norrkoping",
-    "place:north-america/mexico/uxmal"
+    "place:north-america/mexico/uxmal",
+    "place:europe/sweden/sodermanland/mora"
   ],
   "last": {
-    "key": "place:north-america/mexico/uxmal",
-    "groupKey": "north-america/mexico",
-    "mediaId": "17903589198682910",
-    "postedAt": "2026-12-18T11:32:33.555Z"
+    "key": "place:europe/sweden/sodermanland/mora",
+    "groupKey": "europe/sweden",
+    "mediaId": "18124966252976119",
+    "postedAt": "2026-12-19T11:32:16.364Z"
   }
 }
