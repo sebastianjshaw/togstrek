@@ -44,12 +44,13 @@
     "place:europe/switzerland/meyrin",
     "place:europe/sweden/ostergotland/norrkoping",
     "place:north-america/mexico/uxmal",
-    "place:europe/sweden/sodermanland/mora"
+    "place:europe/sweden/sodermanland/mora",
+    "place:asia/nepal/pokhara"
   ],
   "last": {
-    "key": "place:europe/sweden/sodermanland/mora",
-    "groupKey": "europe/sweden",
-    "mediaId": "18124966252976119",
-    "postedAt": "2026-12-19T11:32:16.364Z"
+    "key": "place:asia/nepal/pokhara",
+    "groupKey": "asia/nepal",
+    "mediaId": "18137120002687179",
+    "postedAt": "2026-12-20T11:32:24.863Z"
   }
 }
