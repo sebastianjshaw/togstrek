@@ -45,12 +45,13 @@
     "place:europe/sweden/ostergotland/norrkoping",
     "place:north-america/mexico/uxmal",
     "place:europe/sweden/sodermanland/mora",
-    "place:asia/nepal/pokhara"
+    "place:asia/nepal/pokhara",
+    "place:europe/sweden/halland/halmstad"
   ],
   "last": {
-    "key": "place:asia/nepal/pokhara",
-    "groupKey": "asia/nepal",
-    "mediaId": "18137120002687179",
-    "postedAt": "2026-12-20T11:32:24.863Z"
+    "key": "place:europe/sweden/halland/halmstad",
+    "groupKey": "europe/sweden",
+    "mediaId": "17923022142552024",
+    "postedAt": "2026-12-21T11:32:06.164Z"
   }
 }
