@@ -47,12 +47,13 @@
     "place:europe/sweden/sodermanland/mora",
     "place:asia/nepal/pokhara",
     "place:europe/sweden/halland/halmstad",
-    "hiking:kungsleden/etapp-17-adolfstrom-to-rvfallet"
+    "hiking:kungsleden/etapp-17-adolfstrom-to-rvfallet",
+    "place:europe/sweden/ostergotland/linkoping"
   ],
   "last": {
-    "key": "hiking:kungsleden/etapp-17-adolfstrom-to-rvfallet",
-    "groupKey": "hiking/kungsleden",
-    "mediaId": "18022528019744671",
-    "postedAt": "2026-12-22T11:32:35.960Z"
+    "key": "place:europe/sweden/ostergotland/linkoping",
+    "groupKey": "europe/sweden",
+    "mediaId": "18146229952627957",
+    "postedAt": "2026-12-23T11:32:23.022Z"
   }
 }
