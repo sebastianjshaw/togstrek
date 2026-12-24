@@ -48,12 +48,13 @@
     "place:asia/nepal/pokhara",
     "place:europe/sweden/halland/halmstad",
     "hiking:kungsleden/etapp-17-adolfstrom-to-rvfallet",
-    "place:europe/sweden/ostergotland/linkoping"
+    "place:europe/sweden/ostergotland/linkoping",
+    "place:europe/slovenia/piran"
   ],
   "last": {
-    "key": "place:europe/sweden/ostergotland/linkoping",
-    "groupKey": "europe/sweden",
-    "mediaId": "18146229952627957",
-    "postedAt": "2026-12-23T11:32:23.022Z"
+    "key": "place:europe/slovenia/piran",
+    "groupKey": "europe/slovenia",
+    "mediaId": "18206009206388669",
+    "postedAt": "2026-12-24T11:32:04.500Z"
   }
 }
