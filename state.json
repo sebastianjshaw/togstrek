@@ -49,12 +49,13 @@
     "place:europe/sweden/halland/halmstad",
     "hiking:kungsleden/etapp-17-adolfstrom-to-rvfallet",
     "place:europe/sweden/ostergotland/linkoping",
-    "place:europe/slovenia/piran"
+    "place:europe/slovenia/piran",
+    "place:asia/taiwan/taipei"
   ],
   "last": {
-    "key": "place:europe/slovenia/piran",
-    "groupKey": "europe/slovenia",
-    "mediaId": "18206009206388669",
-    "postedAt": "2026-12-24T11:32:04.500Z"
+    "key": "place:asia/taiwan/taipei",
+    "groupKey": "asia/taiwan",
+    "mediaId": "18399766183229809",
+    "postedAt": "2026-12-25T11:32:21.509Z"
   }
 }
