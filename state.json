@@ -50,12 +50,13 @@
     "hiking:kungsleden/etapp-17-adolfstrom-to-rvfallet",
     "place:europe/sweden/ostergotland/linkoping",
     "place:europe/slovenia/piran",
-    "place:asia/taiwan/taipei"
+    "place:asia/taiwan/taipei",
+    "place:asia/tajikistan/iskanderkul"
   ],
   "last": {
-    "key": "place:asia/taiwan/taipei",
-    "groupKey": "asia/taiwan",
-    "mediaId": "18399766183229809",
-    "postedAt": "2026-12-25T11:32:21.509Z"
+    "key": "place:asia/tajikistan/iskanderkul",
+    "groupKey": "asia/tajikistan",
+    "mediaId": "17894682939653036",
+    "postedAt": "2026-12-26T11:32:04.733Z"
   }
 }
