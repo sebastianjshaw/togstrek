@@ -51,12 +51,13 @@
     "place:europe/sweden/ostergotland/linkoping",
     "place:europe/slovenia/piran",
     "place:asia/taiwan/taipei",
-    "place:asia/tajikistan/iskanderkul"
+    "place:asia/tajikistan/iskanderkul",
+    "place:europe/united-kingdom/england/lymington"
   ],
   "last": {
-    "key": "place:asia/tajikistan/iskanderkul",
-    "groupKey": "asia/tajikistan",
-    "mediaId": "17894682939653036",
-    "postedAt": "2026-12-26T11:32:04.733Z"
+    "key": "place:europe/united-kingdom/england/lymington",
+    "groupKey": "europe/united-kingdom",
+    "mediaId": "17920325325503336",
+    "postedAt": "2026-12-27T11:32:53.692Z"
   }
 }
