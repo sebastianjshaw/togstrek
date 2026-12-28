@@ -52,12 +52,13 @@
     "place:europe/slovenia/piran",
     "place:asia/taiwan/taipei",
     "place:asia/tajikistan/iskanderkul",
-    "place:europe/united-kingdom/england/lymington"
+    "place:europe/united-kingdom/england/lymington",
+    "place:north-america/costa-rica/pacuare"
   ],
   "last": {
-    "key": "place:europe/united-kingdom/england/lymington",
-    "groupKey": "europe/united-kingdom",
-    "mediaId": "17920325325503336",
-    "postedAt": "2026-12-27T11:32:53.692Z"
+    "key": "place:north-america/costa-rica/pacuare",
+    "groupKey": "north-america/costa-rica",
+    "mediaId": "17893845576623117",
+    "postedAt": "2026-12-28T11:32:29.583Z"
   }
 }
