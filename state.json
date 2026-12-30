@@ -54,12 +54,13 @@
     "place:asia/tajikistan/iskanderkul",
     "place:europe/united-kingdom/england/lymington",
     "place:north-america/costa-rica/pacuare",
-    "hiking:bohusleden/etapp-03-skatas-to-kasjon"
+    "hiking:bohusleden/etapp-03-skatas-to-kasjon",
+    "place:asia/kyrgyzstan/tong"
   ],
   "last": {
-    "key": "hiking:bohusleden/etapp-03-skatas-to-kasjon",
-    "groupKey": "hiking/bohusleden",
-    "mediaId": "17964548442273810",
-    "postedAt": "2026-12-29T11:32:05.704Z"
+    "key": "place:asia/kyrgyzstan/tong",
+    "groupKey": "asia/kyrgyzstan",
+    "mediaId": "18506994847110467",
+    "postedAt": "2026-12-30T11:32:09.201Z"
   }
 }
