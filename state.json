@@ -55,12 +55,13 @@
     "place:europe/united-kingdom/england/lymington",
     "place:north-america/costa-rica/pacuare",
     "hiking:bohusleden/etapp-03-skatas-to-kasjon",
-    "place:asia/kyrgyzstan/tong"
+    "place:asia/kyrgyzstan/tong",
+    "hiking:kungsleden/etapp-22-trnasj-to-syter"
   ],
   "last": {
-    "key": "place:asia/kyrgyzstan/tong",
-    "groupKey": "asia/kyrgyzstan",
-    "mediaId": "18506994847110467",
-    "postedAt": "2026-12-30T11:32:09.201Z"
+    "key": "hiking:kungsleden/etapp-22-trnasj-to-syter",
+    "groupKey": "hiking/kungsleden",
+    "mediaId": "18136908775758858",
+    "postedAt": "2026-12-31T11:32:03.939Z"
   }
 }
