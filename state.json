@@ -56,12 +56,13 @@
     "place:north-america/costa-rica/pacuare",
     "hiking:bohusleden/etapp-03-skatas-to-kasjon",
     "place:asia/kyrgyzstan/tong",
-    "hiking:kungsleden/etapp-22-trnasj-to-syter"
+    "hiking:kungsleden/etapp-22-trnasj-to-syter",
+    "place:north-america/costa-rica/terrain-of-costa-rica"
   ],
   "last": {
-    "key": "hiking:kungsleden/etapp-22-trnasj-to-syter",
-    "groupKey": "hiking/kungsleden",
-    "mediaId": "18136908775758858",
-    "postedAt": "2026-12-31T11:32:03.939Z"
+    "key": "place:north-america/costa-rica/terrain-of-costa-rica",
+    "groupKey": "north-america/costa-rica",
+    "mediaId": "18175039729411180",
+    "postedAt": "2027-01-01T11:32:40.225Z"
   }
 }
